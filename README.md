@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestión Uber & Personal
 
 Aplicación Flutter para la gestión de ingresos, gastos y presupuesto, integrando Google Drive para sincronización en la nube.
@@ -90,3 +91,6 @@ Licencia MIT (modifica según tus necesidades)
 
 ¿Dudas o sugerencias?  
 Abre un issue en GitHub o contacta al autor.
+=======
+# DRIVEFLUSH
+>>>>>>> 216eba698a3f7c70af70476e1eb2dcb342a0624f
